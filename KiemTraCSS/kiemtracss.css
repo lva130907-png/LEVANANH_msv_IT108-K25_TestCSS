@@ -1,0 +1,41 @@
+.body{
+    font-family: cursive;
+    background-color: #fff7ed;
+}
+.backgroundH1{
+    background-color: #fde68a;
+    color: #92400e;
+    text-align: center;
+}
+
+.colorH2{
+    color: #92400e ;
+}
+.sectionLink{
+    background-color: #fed7aa;
+    text-align: center;
+}
+.section{
+    text-decoration: none;
+    color: #92400e;
+    font-weight: bold;
+    text-align: center;
+    background-color: #fed7aa;
+    font-size: 17px;
+}
+.section:hover{
+    background-color: #3e2a13;
+    color: white;
+}
+.sectionP{
+    background-color: white;
+}
+.color:hover{
+    background-color: #78350f;
+    color: yellow;
+}
+.footer{
+    text-align: center;
+    color: white;
+    background-color: #78350f;
+}
